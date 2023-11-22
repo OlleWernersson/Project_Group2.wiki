@@ -8,5 +8,3 @@ Game Plan:
 * Lobby
 * Game
 * Scorebord
-
-BI
