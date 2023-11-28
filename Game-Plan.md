@@ -17,3 +17,5 @@ Components: (saker som upprepas)
 * Frågor 
 
 Start with making it work for one singular player. 
+
+Vill vi använda fler krokar än created? 
