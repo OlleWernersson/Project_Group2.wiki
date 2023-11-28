@@ -11,9 +11,9 @@ Game Plan:
 * Game
 * Scorebord
 
-Components: 
-* Spelpjäs 
-* Städer 
-* 
+Components: (saker som upprepas) 
+* Spelpjäs (behöver egen grafik) 
+* Städer (upprepas) 
+* Frågor 
 
 Start with making it work for one singular player. 
